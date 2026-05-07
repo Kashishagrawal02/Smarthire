@@ -97,23 +97,6 @@ function RecruiterNavbar() {
         {/* Right Side */}
         <div className="flex items-center gap-5">
           
-          {/* Message Icon */}
-          <button
-            onClick={handleMessages}
-            className="relative cursor-pointer hover:scale-110 transition-all duration-300"
-            title="Messages"
-          >
-            <MessageSquare
-              size={24}
-              className="text-white"
-            />
-
-            {unreadMessages > 0 && (
-              <span className="absolute -top-2 -right-2 bg-red-500 text-white text-xs font-bold min-w-[18px] h-[18px] px-1 rounded-full flex items-center justify-center">
-                {unreadMessages}
-              </span>
-            )}
-          </button>
 
           {/* Name + Company */}
           <div className="hidden md:flex flex-col text-right">

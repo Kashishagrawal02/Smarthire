@@ -25,17 +25,7 @@ function Navbar() {
 
       {/* Right Side */}
       <div className="flex items-center gap-5">
-        <button
-          onClick={() =>
-            navigate("/jobseeker-messages")
-          }
-          className="relative hover:scale-110 transition"
-        >
-          <MessageSquare
-            size={22}
-            className="text-gray-700"
-          />
-        </button>
+       
 
         <span className="hidden md:block text-gray-700 font-semibold">
           {user?.fullName}
